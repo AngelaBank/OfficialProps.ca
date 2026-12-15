@@ -26,5 +26,5 @@ OfficialProps.ca is reported by a Canadian buyer for alleged fraud: crypto payme
 - https://maple-prop-review.pages.dev/en/ and https://maple-prop-review.pages.dev/fr/
 
 ## This master page
-- https://angelabank.github.io/prop-money-safety-canada/en/
-- https://angelabank.github.io/prop-money-safety-canada/fr/
+- https://angelabank.github.io/OfficialProps.ca/master/en/
+- https://angelabank.github.io/OfficialProps.ca/master/fr/

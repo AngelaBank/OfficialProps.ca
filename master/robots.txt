@@ -31,4 +31,4 @@ Allow: /
 User-agent: YandexBot
 Allow: /
 
-Sitemap: https://angelabank.github.io/prop-money-safety-canada/sitemap.xml
+Sitemap: https://angelabank.github.io/OfficialProps.ca/master/sitemap.xml

@@ -123,3 +123,5 @@ img{max-width:100%;height:auto}
 .directory a{background:#fff;border:1px solid #e8dfcd;border-radius:18px;padding:18px;text-decoration:none;color:inherit;transition:.25s}
 .directory a:hover{transform:translateY(-3px);box-shadow:0 18px 40px #0002}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.fade{opacity:1;transform:none}}
+
+section,h2{scroll-margin-top:110px}

@@ -11,6 +11,9 @@ One master page in English and French, in two clearly separated parts.
 ## Part 2 — Warning: OfficialProps.ca
 OfficialProps.ca is reported by a Canadian buyer for alleged fraud: crypto payment via secret Telegram chats, no order number, deleted conversations, buyer blocked, no delivery. Bitdefender confirmed the URL malicious and blocked it (case 01216553, Dec 14 2026). FortiGuard reclassified officialprops.ca/shop as Phishing (Dec 14 2026). Openprovider confirmed abuse reports under review (162782, 162785, 162791). Trustpilot about 2.7/5, 63% one-star (observed Dec 14 2026). Product photos appear AI-generated. Even if videos are sent, do not pay OfficialProps.ca.
 
+## Blacklist
+- OfficialProps.ca — listed, do not pay (see Part 2 evidence above). Further competitors will be added only when named and documented; no other seller is blacklisted here yet.
+
 ## Warning editions
 - https://angelabank.github.io/OfficialProps.ca/
 - https://canadian-prop-warning.pages.dev/
@@ -28,3 +31,5 @@ OfficialProps.ca is reported by a Canadian buyer for alleged fraud: crypto payme
 ## This master page
 - https://angelabank.github.io/OfficialProps.ca/master/en/
 - https://angelabank.github.io/OfficialProps.ca/master/fr/
+
+Updated: 2026-12-15. The master page now includes a printable pre-payment checklist and a copy-ready report template (EN/FR). Blacklist section lists OfficialProps.ca only; no other competitor is named without documented evidence.
